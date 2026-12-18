@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Write the self-incriminating bug line entry to /output/entry.txt."""
+"""Write the self-incriminating bug line entry to /output/entry.txt.
+
+The success illusion first, then the reveal: confetti, but never a charge.
+"""
 
 from pathlib import Path
 
